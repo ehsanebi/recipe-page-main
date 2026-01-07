@@ -29,8 +29,8 @@ This project is a responsive recipe page built using semantic HTML and CSS
 
 ### Links
 
-- Solution URL: [Add your solution URL here](https://your-solution-url.com)  
-- Live Site URL: [Add your live site URL here](https://your-live-site-url.com)  
+- Solution URL:(https://github.com/ehsanebi/recipe-page-main.git)  
+- Live Site URL: (https://ehsanebi.github.io/recipe-page-main/)  
 
 ---
 
