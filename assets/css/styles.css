@@ -68,10 +68,10 @@ body {
     font-size: 1rem;
 }
 
-.article {
+main {
     background-color: var(--White);
     max-width: 759px;
-    margin: 6.25rem;
+    margin: 7.25rem;
     border-radius: 1.25rem;
 }
 
@@ -161,7 +161,7 @@ body {
         background-color: var(--Stone100);
     }
 
-    .article {
+    main {
         width: 100%;
         margin: 0;
         border-radius: 0;
